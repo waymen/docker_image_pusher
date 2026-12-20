@@ -267,8 +267,8 @@ registry.k8s.io/sig-storage/nfs-subdir-external-provisioner:v4.0.2
 #registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.6.0
 #registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.4.2
 #kubesphere/ks-apiserver:v3.1.0
-kubesphere/ks-apiserver:v3.1.1
-kubesphere/kube-state-metrics:v1.9.7
+#kubesphere/ks-apiserver:v3.1.1
+#kubesphere/kube-state-metrics:v1.9.7
 #kubesphere/ks-console:v3.1.0
 #kubesphere/ks-controller-manager:v3.1.0
 #minio/minio:RELEASE.2019-08-07T01-59-21Z
@@ -287,3 +287,4 @@ kubesphere/kube-state-metrics:v1.9.7
 #xuxueli/xxl-job-admin:3.3.2
 #seataio/seata-server:1.8.0.2
 # seataio/seata-server:2.0.0
+csiplugin/snapshot-controller:v3.0.3
