@@ -288,3 +288,5 @@ registry.k8s.io/sig-storage/nfs-subdir-external-provisioner:v4.0.2
 #seataio/seata-server:1.8.0.2
 # seataio/seata-server:2.0.0
 csiplugin/snapshot-controller:v3.0.3
+kubesphere/kubectl:v1.18.0
+mirrorgooglecontainers/defaultbackend-amd64:1.4
